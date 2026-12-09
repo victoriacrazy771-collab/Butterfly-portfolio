@@ -1,0 +1,225 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Butterfly Garden - Version 3</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #f156ff;
+            font-size: 36px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #f156ff;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        /* Flexbox container */
+
+        .card-container {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: space-between;
+            align-items: stretch;
+            gap: 20px;
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        /* Three regular butterfly boxes */
+
+        .card {
+            flex: 1 1 200px;
+            height: 480px;
+            box-sizing: border-box;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .card:nth-child(1) {
+            background-color: #f9d6dc;
+        }
+
+        .card:nth-child(2) {
+            background-color: #d9ead3;
+        }
+
+        .card:nth-child(3) {
+            background-color: #fce4c8;
+        }
+
+        /* Larger Blue Morpho sale box */
+
+        .sale-card {
+            flex: 2 1 400px;
+            min-height: 550px;
+            box-sizing: border-box;
+            background-color: #d9e8f5;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Images */
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .sale-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #59465c;
+        }
+
+        p {
+            color: #625b62;
+            line-height: 1.5;
+        }
+
+        .card p:not(.price) {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: #59465c;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: auto;
+            padding-top: 15px;
+        }
+
+        .sale-label {
+            color: #a34f75;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #786b75;
+            font-size: 16px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>The Butterfly Garden</h1>
+
+    <p class="subtitle">
+        Beautiful preserved butterflies for your home and collection.
+    </p>
+
+    <div class="card-container">
+
+        <!-- Monarch Butterfly -->
+
+        <div class="card">
+            <img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Monarch/main/s-l1200.jpg"
+                 alt="Framed Monarch Butterfly">
+
+            <h2>Monarch Butterfly</h2>
+
+            <p>
+                A beautiful orange and black butterfly
+                displayed in an elegant frame.
+                Perfect for nature lovers.
+            </p>
+
+            <p class="price">$45.00</p>
+        </div>
+
+        <!-- Swallowtail Butterfly -->
+
+        <div class="card">
+            <img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Swallowtail/main/rn-image_picker_lib_temp_2af2c04c-b213-479e-8fc0-85ca5b4f50ec_1024x.jpg.webp"
+                 alt="Framed Swallowtail Butterfly">
+
+            <h2>Swallowtail Butterfly</h2>
+
+            <p>
+                A stunning yellow and black butterfly
+                specimen that adds a natural touch
+                to any room.
+            </p>
+
+            <p class="price">$50.00</p>
+        </div>
+
+        <!-- Painted Lady Butterfly -->
+
+        <div class="card">
+            <img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Painted-lady-frame/main/images-3.jpeg"
+                 alt="Framed Painted Lady Butterfly">
+
+            <h2>Painted Lady</h2>
+
+            <p>
+                A delicate orange and brown butterfly,
+                beautifully preserved for your
+                personal collection.
+            </p>
+
+            <p class="price">$40.00</p>
+        </div>
+
+        <!-- Blue Morpho Sale Box -->
+
+        <div class="sale-card">
+
+            <p class="sale-label">SPECIAL SALE – 25% OFF!</p>
+
+            <img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Blue-Morpho/main/46537-butterflyblackframe-447_1.jpg.webp"
+                 alt="Framed Blue Morpho Butterfly">
+
+            <h2>Blue Morpho – Featured Collection</h2>
+
+            <p>
+                Known for its brilliant iridescent blue wings,
+                this stunning preserved butterfly makes
+                a beautiful statement display.
+                Get yours while the special offer lasts!
+            </p>
+
+            <p class="price">
+                $48.75
+                <span class="old-price">$65.00</span>
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
